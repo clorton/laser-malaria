@@ -348,7 +348,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "laser-core", specifier = ">=1.0.0" },
-    { name = "laser-generic", specifier = "==1.0.0" },
+    { name = "laser-generic", specifier = ">=1.0.0" },
 ]
 
 [[package]]
